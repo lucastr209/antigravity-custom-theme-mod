@@ -109,6 +109,7 @@ fn cli_help_version_and_themes_list() {
         "Gemini-chan Live",
         "Furina Live",
         "WLOP Cosmic",
+        "Anime Cyberpunk",
         "Midnight Obsidian",
     ] {
         assert!(
@@ -153,6 +154,7 @@ fn cli_build_lazy_http_payload_and_syntax_check() {
 
     for rel_asset in [
         "assets/wlop_cosmic_2k.webp",
+        "assets/anime_cyberpunk.jpg",
         "assets/wallpapergeminichan.mp4",
         "assets/furina-bg.mp4",
         "assets/voice/tawa_voice1.mp3",
